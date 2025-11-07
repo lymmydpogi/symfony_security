@@ -9,7 +9,7 @@ security:
             memory:
                 users:
                     admin:
-                        password: '$2y$13$exampleHashedPassword12345678901234567890123456789012345678'
+                        password: '$2y$13$EEgPN9rYJtn7a/N3.6/Hu.vylmD9HoISOYKqQITpW1xG1LJXmhzYm'
                         roles: ['ROLE_ADMIN']
                     user:
                         password: '$2y$13$exampleHashedPassword98765432109876543210987654321098765432'
@@ -20,9 +20,12 @@ security:
             pattern: ^/(_(profiler|wdt)|css|images|js)/
             security: false
         main:
-            lazy: true
+            
             provider: users_in_memory
+            http_basic:
+                realm: "PROTECTED AREA"
 
+            lazy: true
             # activate different ways to authenticate
             # https://symfony.com/doc/current/security.html#the-firewall
 
@@ -32,8 +35,8 @@ security:
     # Easy way to control access for large sections of your site
     # Note: Only the *first* access control that matches will be used
     access_control:
-        - { path: ^/admin, roles: ROLE_ADMIN }
-        - { path: ^/dashboard, roles: ROLE_USER }
+       # - { path: ^/admin, roles: ROLE_ADMIN }
+        - { path: ^/dashboard, roles: [ROLE_USER, ROLE_ADMIN] }
 
 when@test:
     security:
