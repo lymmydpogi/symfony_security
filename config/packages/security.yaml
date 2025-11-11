@@ -9,10 +9,10 @@ security:
             memory:
                 users:
                     admin:
-                        password: '$2y$13$c8I5/OX/m/3XNDLS6nv..OrnH/VJ1b1JapMImkeBGLQUPw0pxy0Hq'
+                        password: '$2y$13$EkdDtfu1TFiACTbafLopPe8fUx15FO0dYf4St3Tnwg8bV1.Z6vcj6'
                         roles: ['ROLE_ADMIN']
                     user:
-                        password: '$2y$13$GbRX3ek171ckmJDqTj0CuOXrQ5H.Y1q/ezy1Ih/eJEhT1vqXAGOsG'
+                        password: '$2y$13$EkdDtfu1TFiACTbafLopPe8fUx15FO0dYf4St3Tnwg8bV1.Z6vcj6'
                         roles: ['ROLE_USER']
 
     firewalls:
